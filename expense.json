@@ -1,0 +1,37 @@
+[
+    {
+        "file": "storage.py",
+        "changes": [
+            {
+                "type": "addition",
+                "line": 2,
+                "content": "file_path = 'expense.json'"
+            },
+            {
+                "type": "addition",
+                "line": 3,
+                "content": "def load_data(file_path):"
+            },
+            {
+                "type": "addition",
+                "line": 4,
+                "content": "    with open(file_path, 'r') as file:"
+            },
+            {
+                "type": "addition",
+                "line": 5,
+                "content": "        expense = load(file)"
+            },
+            {
+                "type": "addition",
+                "line": 6,
+                "content": "        print(f\"Data loaded from {file} {data}\")"
+            },
+            {
+                "type": "addition",
+                "line": 7,
+                "content": "    return data"
+            }
+        ]
+    }
+]
